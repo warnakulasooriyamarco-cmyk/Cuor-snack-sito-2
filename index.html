@@ -167,7 +167,7 @@ nav a button:hover {
   <nav id="menu">
     <a href="Cuorsnack.html"><button>Home</button></a>
     <a href="chi-siamo.html"><button>Chi siamo</button></a>
-    <a href="prodotti.html"><button>Prodotti</button></a>
+    <a href="Prodotti.html"><button>Prodotti</button></a>
     <a href="#"><button>Contatti</button></a>
   </nav>
   <img src="Cuorsnack.png" alt="Logo Cuor Snack" class="logo-small" />
@@ -221,7 +221,7 @@ function createProductBox(product) {
 
   box.onclick = () => {
     window.location.href = 
-    `prodotto.html?name=${encodeURIComponent(product.name)}&img=${encodeURIComponent(product.img)}`;
+    `Prodotto.html?name=${encodeURIComponent(product.name)}&img=${encodeURIComponent(product.img)}`;
   };
 
   container.appendChild(box);
